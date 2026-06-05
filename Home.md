@@ -1,5 +1,5 @@
 <html>
-<img align="left" width="512" height="512" alt="GNM_logo2" src="https://github.com/user-attachments/assets/bb0a9949-91cf-49f6-8c13-f301880d9a16" />
+<img align="left" width="400" height="400" alt="GNM_logo2" src="https://github.com/user-attachments/assets/bb0a9949-91cf-49f6-8c13-f301880d9a16" />
 </html>
 
 # Welcome to the Ghana Neuroscience Masterclass 2026!
