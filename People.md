@@ -17,7 +17,7 @@ Fun activities: running, gym, singing/dancing
 **Project Coordinator**\
 Graduate Student, UMass Lowell\
 Email: [watsonwilson25@gmail.com](mailto:watsonwilson25@gmail.com)\
-LinkedIn: [linkedin.com/in/wilson-komla](http://linkedin.com/in/wilson-komla)
+LinkedIn: [wilson-komla](http://linkedin.com/in/wilson-komla)
 
 Research Interests: Pharmaceutics, Drug Delivery & Development, Oncology, Nanomedicine
 
