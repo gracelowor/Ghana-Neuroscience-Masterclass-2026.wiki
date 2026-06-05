@@ -106,4 +106,4 @@ $ git merge feature_branch # merge feature_branch --> main.
 
 Questions and Discussion:
 
-If you have questions or need help, email Grace Lowor (gracelowor@gmail.com) or another course TA (see the [People](https://github.com/AllenInstitute/swdb_2025_student/wiki/People) page for contact information).
+If you have questions or need help, email Grace Lowor (gracelowor@gmail.com) or another course TA (see the [People](https://github.com/gracelowor/Ghana-Neuroscience-Masterclass-2026/wiki/People) page for contact information).
