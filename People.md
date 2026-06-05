@@ -28,7 +28,7 @@ Ask me about: Faith, Fitness, Tennis, Medicine
 
 **Technical Support Lead**\
 MSc, Mechatronic Engineering, Ashesi University\
-Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com)\
+Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com), [matthew.oduamafu@ashesi.edu.gh](matthew.oduamafu@ashesi.edu.gh)\
 GitHub: [Matthew-Oduamafu](https://github.com/Matthew-Oduamafu)
 
 Research Interests: Federated machine learning, precision agriculture, AI-driven embedded systems, autonomous robotics
