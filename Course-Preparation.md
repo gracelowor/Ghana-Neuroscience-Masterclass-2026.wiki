@@ -1,4 +1,4 @@
-Before arriving at Friday Harbor, please do the following:
+Before starting the masterclass, please do the following:
 
 1. Make sure you have internet access.
 1. Make sure you have access to 'git' or 'github'.
