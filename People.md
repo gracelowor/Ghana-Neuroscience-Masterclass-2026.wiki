@@ -11,30 +11,6 @@ Research Interests: human neuroscience, electrophysiology, movement disorders, m
 
 Fun activities: running, gym, singing/dancing
 
-## Wilson Komla 
-<img align="right" width="200" height="200" alt="Head Shot_wilson" src="https://github.com/user-attachments/assets/03c229f9-a52c-420d-b83c-2b876daa7781" />
-
-**Project Coordinator**\
-Graduate Student, UMass Lowell\
-Email: [watsonwilson25@gmail.com](mailto:watsonwilson25@gmail.com)\
-LinkedIn: [wilson-komla](http://linkedin.com/in/wilson-komla)
-
-Research Interests: Pharmaceutics, Drug Delivery & Development, Oncology, Nanomedicine
-
-Ask me about: Faith, Fitness, Tennis, Medicine
-
-## Matthew Oduamafu 
-<img align= "right" width="200" height="180" alt="matthew_2" src="https://github.com/user-attachments/assets/3837d03a-ae9c-4bd1-85fa-1128081fed6d" />
-
-**Technical Support Lead**\
-MSc, Mechatronic Engineering, Ashesi University\
-Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com), [matthew.oduamafu@ashesi.edu.gh](mailto:matthew.oduamafu@ashesi.edu.gh)\
-GitHub: [Matthew-Oduamafu](https://github.com/Matthew-Oduamafu)
-
-Research Interests: Federated machine learning, precision agriculture, AI-driven embedded systems, autonomous robotics
-
-Fun activities: coding, watching movies/documentaries
-
 ## Bernie Simone Owusu-Yaw, PhD
 <img align= "right" width="200" height="200" alt="bernie_headshot" src="https://github.com/user-attachments/assets/fe93df3d-b4b0-47b0-acc2-16ec672fd55c" />
 
@@ -60,7 +36,7 @@ Research interests:   Neuronal membrane proteasome, Neuroplasticity, Synaptic Pl
 Fun activities: Badminton, Chess, Classical music (singing and playing)
 
 ## Ama Boakye-Agyei
-<img width="200" height="200" alt="ama" src="https://github.com/user-attachments/assets/1b0f6d7d-345b-4d66-914f-cb357aaf3dee" />
+<img align= "right" width="200" height="200" alt="ama" src="https://github.com/user-attachments/assets/1b0f6d7d-345b-4d66-914f-cb357aaf3dee" />
 
 **Faculty Member, Neural circuits, Cognition, and Behavior**\
 PhD Student, Interdisciplinary Program in Neuroscience, George Mason University\
@@ -70,6 +46,29 @@ Research interests: Cognition and cognitive decline, animal behavior, mental dis
 
 Fun activities: biking, gym, reading and writing
 
+## Wilson Komla 
+<img align="right" width="200" height="200" alt="Head Shot_wilson" src="https://github.com/user-attachments/assets/03c229f9-a52c-420d-b83c-2b876daa7781" />
+
+**Project Coordinator**\
+Graduate Student, UMass Lowell\
+Email: [watsonwilson25@gmail.com](mailto:watsonwilson25@gmail.com)\
+LinkedIn: [wilson-komla](http://linkedin.com/in/wilson-komla)
+
+Research Interests: Pharmaceutics, Drug Delivery & Development, Oncology, Nanomedicine
+
+Ask me about: Faith, Fitness, Tennis, Medicine
+
+## Matthew Oduamafu 
+<img align= "right" width="200" height="180" alt="matthew_2" src="https://github.com/user-attachments/assets/3837d03a-ae9c-4bd1-85fa-1128081fed6d" />
+
+**Technical Support Lead**\
+MSc, Mechatronic Engineering, Ashesi University\
+Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com), [matthew.oduamafu@ashesi.edu.gh](mailto:matthew.oduamafu@ashesi.edu.gh)\
+GitHub: [Matthew-Oduamafu](https://github.com/Matthew-Oduamafu)
+
+Research Interests: Federated machine learning, precision agriculture, AI-driven embedded systems, autonomous robotics
+
+Fun activities: coding, watching movies/documentaries
 
 ## Naa Akle Afriyie Okantey
 <img align= "right" width="200" height="200" alt="naa_headshot" src="https://github.com/user-attachments/assets/9feb8f3d-21ad-4380-8dad-4c4c70fe8400" />
@@ -79,10 +78,33 @@ PhD Student, Musicology, Princeton University\
 Email: [no8260@princeton.edu](mailto:no8260@princeton.edu), [naokantey002@gmail.com](mailto:naokantey002@gmail.com)\
 LinkedIn: [naa-akle-afriyie-okantey](https://www.linkedin.com/in/naa-akle-afriyie-okantey-985522241/)
 
-Research Interests: music, diaspora, new media, and sustainability.
+Research Interests: music, diaspora, new media, and sustainability
 
 Fun Activities: Drawing, gym, and singing
 
-***
+## Benjamin Appiah Yeboah
+<img align= "right" width="200" height="200" alt="benjie-headshot" src="https://github.com/user-attachments/assets/5430ea4a-2b9a-4895-a094-3aa455330ae4" />
 
+**Teaching/Learning Assistant**\
+MPhil Biomedical Engineering, Kwame Nkrumah University of Science and Technology
+
+Research Interests: Computational neuroscience, NeuroAI, Neuroimaging, Medical AI, Trustworthy AI
+
+Fun activities: Video games, playing football  
+
+***
+# Advisors
+## Michael S. Okun, MD
+<img align="right" width="180" height="180" alt="Okun-headshot" src="https://github.com/user-attachments/assets/dcacb553-9430-485b-8a2b-92af78532fc2" />
+
+Adelaide Lackner Distinguished Professor of Neurology
+
+Executive Director, Norman Fixel Institute for Neurological Diseases
+
+University of Florida
+
+Email: [okun@neurology.ufl.edu](mailto:okun@neurology.ufl.edu)\
+LinkedIn: [michael-s-okun](https://www.linkedin.com/in/michael-s-okun-97075565/)
+
+***
 # Students
