@@ -59,6 +59,18 @@ Research interests:   Neuronal membrane proteasome, Neuroplasticity, Synaptic Pl
 
 Fun activities: Badminton, Chess, Classical music (singing and playing)
 
+## Ama Boakye-Agyei
+<img width="200" height="200" alt="ama" src="https://github.com/user-attachments/assets/1b0f6d7d-345b-4d66-914f-cb357aaf3dee" />
+
+**Faculty Member, Neural circuits, Cognition, and Behavior**\
+PhD Student, Interdisciplinary Program in Neuroscience, George Mason University\
+Email: [aboakyea@gmu.edu](mailto:aboakyea@gmu.edu)
+
+Research interests: Cognition and cognitive decline, animal behavior, mental disorders
+
+Fun activities: biking, gym, reading and writing
+
+
 ## Naa Akle Afriyie Okantey
 <img align= "right" width="200" height="200" alt="naa_headshot" src="https://github.com/user-attachments/assets/9feb8f3d-21ad-4380-8dad-4c4c70fe8400" />
 
