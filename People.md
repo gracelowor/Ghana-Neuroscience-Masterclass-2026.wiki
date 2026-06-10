@@ -7,7 +7,7 @@ PhD Candidate, Biomedical Engineering, University of Florida\
 Email: [g.lowor@ufl.edu](mailto:g.lowor@ufl.edu), [gracelowor@gmail.com](mailto:gracelowor@gmail.com)\
 GitHub: [gracelowor](https://github.com/gracelowor)
 
-Research Interests: human neuroscience, electrophysiology, movement disorders, machine learning, human behavior
+Research Interests: human neuroscience, electrophysiology, movement disorders, machine learning
 
 Fun activities: running, gym, singing/dancing
 
@@ -28,12 +28,48 @@ Ask me about: Faith, Fitness, Tennis, Medicine
 
 **Technical Support Lead**\
 MSc, Mechatronic Engineering, Ashesi University\
-Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com), [matthew.oduamafu@ashesi.edu.gh](matthew.oduamafu@ashesi.edu.gh)\
+Email: [mattoduamafu@gmail.com](mailto:mattoduamafu@gmail.com), [matthew.oduamafu@ashesi.edu.gh](mailto:matthew.oduamafu@ashesi.edu.gh)\
 GitHub: [Matthew-Oduamafu](https://github.com/Matthew-Oduamafu)
 
 Research Interests: Federated machine learning, precision agriculture, AI-driven embedded systems, autonomous robotics
 
 Fun activities: coding, watching movies/documentaries
+
+## Bernie Simone Owusu-Yaw, PhD
+<img align= "right" width="200" height="200" alt="bernie_headshot" src="https://github.com/user-attachments/assets/fe93df3d-b4b0-47b0-acc2-16ec672fd55c" />
+
+**Faculty Member, Neurological and Psychiatric Disorders**\
+Postdoctoral Research Fellow, Brigham and Women’s Hospital, Harvard Medical School\
+Email: [bowusu-yaw@bwh.harvard.edu](mailto:bowusu-yaw@bwh.harvard.edu)\
+LinkedIn: [bernie-simone-owusu](https://www.linkedin.com/in/bernie-simone-owusu-yaw-30bb9023a?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+
+Research Interests: Gene Therapy, Neurodegenerative diseases, Focused Ultrasound
+
+Fun Activities: Reading, Gym, Cooking, Singing
+
+## Benjamin Baah Konadu, OD
+<img align= "right" width="200" height="200" alt="braBen_headshot" src="https://github.com/user-attachments/assets/cc3d45c9-925c-4a2a-b4dd-9d462f2fde0c" />
+
+**Faculty Member, Fundamentals of Neuroscience and Brain Function**\
+Phd Student, Department Of Biology (Neurobiology) / Interdisciplinary Program in Neuroscience (IPN), Georgetown University\
+Email: [bb1232@georgetown.edu](mailto:bb1232@georgetown.edu) / [baahkonadu@gmail.com](mailto:baahkonadu@gmail.com)\
+LinkedIn: [benjamin-baah-konadu](https://www.linkedin.com/in/benjamin-baah-konadu-od-58a430147/)
+
+Research interests:   Neuronal membrane proteasome, Neuroplasticity, Synaptic Plasticity, Proteomics, Experience-dependent Plasticity, BONCAT, Proteasome Activity
+
+Fun activities: Badminton, Chess, Classical music (singing and playing)
+
+## Naa Akle Afriyie Okantey
+<img align= "right" width="200" height="200" alt="naa_headshot" src="https://github.com/user-attachments/assets/9feb8f3d-21ad-4380-8dad-4c4c70fe8400" />
+
+**Teaching/Learning Assistant**\
+PhD Student, Musicology, Princeton University\
+Email: [no8260@princeton.edu](mailto:no8260@princeton.edu), [naokantey002@gmail.com](mailto:naokantey002@gmail.com)\
+LinkedIn: [naa-akle-afriyie-okantey](https://www.linkedin.com/in/naa-akle-afriyie-okantey-985522241/)
+
+Research Interests: music, diaspora, new media, and sustainability.
+
+Fun Activities: Drawing, gym, and singing
 
 ***
 
