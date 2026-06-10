@@ -27,7 +27,7 @@ Fun Activities: Reading, Gym, Cooking, Singing
 <img align= "right" width="200" height="200" alt="braBen_headshot" src="https://github.com/user-attachments/assets/cc3d45c9-925c-4a2a-b4dd-9d462f2fde0c" />
 
 **Faculty Member, Fundamentals of Neuroscience and Brain Function**\
-Phd Student, Department Of Biology (Neurobiology) / Interdisciplinary Program in Neuroscience, Georgetown University\
+PhD Student, Department Of Biology (Neurobiology) / Interdisciplinary Program in Neuroscience, Georgetown University\
 Email: [bb1232@georgetown.edu](mailto:bb1232@georgetown.edu) / [baahkonadu@gmail.com](mailto:baahkonadu@gmail.com)\
 LinkedIn: [benjamin-baah-konadu](https://www.linkedin.com/in/benjamin-baah-konadu-od-58a430147/)
 
