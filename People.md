@@ -86,7 +86,9 @@ Fun Activities: Drawing, gym, and singing
 <img align= "right" width="200" height="200" alt="benjie-headshot" src="https://github.com/user-attachments/assets/5430ea4a-2b9a-4895-a094-3aa455330ae4" />
 
 **Teaching/Learning Assistant**\
-MPhil Biomedical Engineering, Kwame Nkrumah University of Science and Technology
+MPhil Biomedical Engineering, Kwame Nkrumah University of Science and Technology\
+Email: [bayeboah24@st.knust.edu.gh](mailto:bayeboah24@st.knust.edu.gh)\
+LinkedIn: [benjamin-yeboah-appiah](https://www.linkedin.com/in/benjamin-yeboah-appiah)
 
 Research Interests: Computational neuroscience, NeuroAI, Neuroimaging, Medical AI, Trustworthy AI
 
