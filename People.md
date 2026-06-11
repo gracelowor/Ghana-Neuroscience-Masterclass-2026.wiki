@@ -60,6 +60,18 @@ Clinical Interests: Functional Neurosurgery
 
 Fun Activities: Drumming, Music Production, Building/Fixing Musical Instruments, Surfing, and Mountain Biking 
 
+## Jiaqing Zhang, MS
+<img align="right" width="200" height="200" alt="jiaqing-headshot" src="https://github.com/user-attachments/assets/8464e6bb-164f-4756-9c3a-63e186ba0cba" />
+
+**Faculty Member, Artificial Intelligence and Computational Neuroscience**\
+PhD candidate, Electrical and Computer Engineering, University of Florida\
+Email: [jiaqing.zhang@ufl.edu](mailto:jiaqing.zhang@ufl.edu)\
+Website: [jiaqing-zhang.com](http://jiaqing-zhang.com/)
+
+Research Interest: AI for healthcare
+
+Hobbies: Bouldering, Pokémon
+
 ## Wilson Komla 
 <img align="right" width="200" height="200" alt="Head Shot_wilson" src="https://github.com/user-attachments/assets/03c229f9-a52c-420d-b83c-2b876daa7781" />
 
@@ -146,5 +158,17 @@ Fellow, Biomedical Engineering Society (BMES)
 
 Email: [agunduz@bme.ufl.edu](mailto:agunduz@bme.ufl.edu)\
 Lab: [Brain Mapping Lab](http://brainmappinglab.org/)
+
+## Teddy Totimeh, MD
+<img align="right" width="180" height="180" alt="totimeh-headshot" src="https://github.com/user-attachments/assets/8538b4dd-3afd-48b5-b960-b6bbfa5d1d1d" />
+
+Consultant Neurosurgeon, Accra Medical Centre
+
+Board Member, International Federation of Neuroendoscopy\
+Executive Board Member, International Society of Paediatric Neurosurgery\
+Member of Editorial Board, World Federation of Neurooncology Societies
+
+LinkedIn: [teddy-totimeh](https://www.linkedin.com/in/teddy-totimeh-61133514/)
+
 ***
 # Students
