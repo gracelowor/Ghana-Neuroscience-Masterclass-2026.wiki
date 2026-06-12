@@ -72,6 +72,19 @@ Research Interest: AI for healthcare
 
 Hobbies: Bouldering, Pokémon
 
+## Ava Burgess
+<img align="right" width="200" height="200" alt="ava-headshot" src="https://github.com/user-attachments/assets/e4159f8e-6f07-4dd3-962d-6a5866234a8f" />
+
+**Faculty Member, Neuroethics**\
+PhD Student, Biomedical Engineering, University of Florida\
+NSF Graduate Fellow\
+Email: [avaburgess@ufl.edu](mailto:avaburgess@ufl.edu), [avaburgess2000@gmail.com] (mailto:avaburgess2000@gmail.com)\
+LinkedIn: [avaburgess](https://www.linkedin.com/in/avaburgess/) 
+
+Research interests: human neuroscience, electrophysiology, neurological disorders, neuroethics, science policy, regulatory science
+
+Fun activities: Baking, skincare, nature walks/activities
+
 ## Wilson Komla 
 <img align="right" width="200" height="200" alt="Head Shot_wilson" src="https://github.com/user-attachments/assets/03c229f9-a52c-420d-b83c-2b876daa7781" />
 
