@@ -78,7 +78,7 @@ Hobbies: Bouldering, Pokémon
 **Faculty Member, Neuroethics**\
 PhD Student, Biomedical Engineering, University of Florida\
 NSF Graduate Fellow\
-Email: [avaburgess@ufl.edu](mailto:avaburgess@ufl.edu), [avaburgess2000@gmail.com] (mailto:avaburgess2000@gmail.com)\
+Email: [avaburgess@ufl.edu](mailto:avaburgess@ufl.edu), [avaburgess2000@gmail.com](mailto:avaburgess2000@gmail.com)\
 LinkedIn: [avaburgess](https://www.linkedin.com/in/avaburgess/) 
 
 Research interests: human neuroscience, electrophysiology, neurological disorders, neuroethics, science policy, regulatory science
