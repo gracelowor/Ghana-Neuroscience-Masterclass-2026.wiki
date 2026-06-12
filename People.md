@@ -181,6 +181,7 @@ Board Member, International Federation of Neuroendoscopy\
 Executive Board Member, International Society of Paediatric Neurosurgery\
 Member of Editorial Board, World Federation of Neurooncology Societies
 
+Email: [teddytotimeh@gmail.com](mailto:teddytotimeh@gmail.com)
 LinkedIn: [teddy-totimeh](https://www.linkedin.com/in/teddy-totimeh-61133514/)
 
 ***
