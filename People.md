@@ -46,7 +46,7 @@ Research interests: Cognition and cognitive decline, animal behavior, mental dis
 
 Fun activities: biking, gym, reading and writing
 
-## Chance Fleeting, MS
+## Chance Fleeting
 <img align="right" width="200" height="200" alt="chance-headshot" src="https://github.com/user-attachments/assets/5b7628fa-e8b2-4875-8863-885764a35bcc" />
 
 **Faculty Member, Neurotechnology and Brain-Computer Interfaces**\
